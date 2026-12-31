@@ -18,6 +18,7 @@
 
     ipod_emu.exe internal_rom.bin iPod_25.1.3.ipsw
     ipod_emu.exe internal_rom.bin iPod_20.1.3.ipsw --disk-image video.img
+    ipod_emu.exe internal_rom.bin iPod_20.1.3.ipsw --boot-bin loader.bin --disk-image video.img
     make_disk.exe iPod_20.1.3.ipsw video.img
 
 To run by double-click or from cmd, add `C:\msys64\ucrt64\bin` to PATH.
